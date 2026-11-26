@@ -4,7 +4,7 @@ Landing personnelle de Louis Burette, product builder freelance. Trois langues
 (FR par défaut, EN, ES) et un agent conversationnel branché sur n8n. En
 production sur louisburette.com, hébergé par Vercel.
 
-vault: ../../../../brain/autorise/projects/louisburette-com.md
+vault: ../../../brain/autorise/projects/louisburette-com.md
 
 ## Stack
 
